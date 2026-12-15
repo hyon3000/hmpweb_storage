@@ -24,3 +24,10 @@ Before moving any asset:
 The repository documentation and migration metadata are covered by the repository `LICENSE`.
 Large binary assets retain their own upstream licenses and notices. They are not relicensed by this repository. See each asset’s accompanying notice before redistribution.
 
+## Current asset groups
+
+The initial migration contains the Chiaki voicebank parts, HT-Demucs pieces,
+audio-to-MIDI ONNX models, FFmpeg/ONNX Runtime WASM binaries, and the office
+and HWP rendering WASM binaries. Relative paths intentionally match the HMP
+source tree so the application can switch origins without changing manifests.
+
