@@ -1,0 +1,3 @@
+\addlanguage {USenglish}{hyphen}{}{2}{3}
+\addlanguage{dumylang}{dumyhyph.tex}{}{2}{2}
+\addlanguage{nohyphenation}{zerohyph.tex}{}{2}{2}
